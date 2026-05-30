@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kaan ❤️ Elinay</title>
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+}
+
+.login-box, .site{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+text-align:center;
+width:90%;
+max-width:400px;
+}
+
+h1{
+color:white;
+margin-bottom:10px;
+}
+
+p{
+color:white;
+}
+
+input{
+padding:10px;
+border:none;
+border-radius:10px;
+width:80%;
+margin-top:10px;
+}
+
+button{
+margin-top:15px;
+padding:10px 20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+background:#ff4d6d;
+color:white;
+font-weight:bold;
+}
+
+.site{
+display:none;
+}
+
+.heart{
+font-size:50px;
+animation:beat 1s infinite;
+}
+
+@keyframes beat{
+0%{transform:scale(1);}
+50%{transform:scale(1.2);}
+100%{transform:scale(1);}
+}
+</style>
+</head>
+<body>
+<div class="login-box" id="login">
+<h1>Giriş 🔒</h1>
+<p>Bu site sadece Elinay için 💖</p>
+<input type="password" id="pass" placeholder="Şifreyi gir" />
+<br/>
+<button onclick="checkPass()">Giriş Yap</button>
+</div>
+
+<div class="site" id="site">
+<div class="heart">❤️</div>
+<h1>Kaan ❤️ Elinay</h1>
+<p>Sen benim en özel hikayemsin.</p>
+<p>Her gün seni daha çok seviyorum.</p>
+<p>💖 Sonsuza kadar birlikte 💖</p>
+</div>
+
+<script>
+function checkPass(){
+const p = document.getElementById('pass').value;
+if(p === '0156'){
+  document.getElementById('login').style.display='none';
+  document.getElementById('site').style.display='block';
+}else{
+  alert('Yanlış şifre!');
+}
+}
+</script>
+</body>
+</html>
